@@ -182,6 +182,9 @@ curl -X POST http://localhost:5000/api/benchmark \
 ## Authors
 
 - **Gaurika Nawani** — [@strawberrykyuu](https://github.com/strawberrykyuu)
+- **Praveet Gupta**
+- **Godwin Thomas**
+- **Sarthak Vyavhare**
 
 ---
 
