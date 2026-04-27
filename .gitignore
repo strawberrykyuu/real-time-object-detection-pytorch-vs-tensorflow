@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+dl_comparison_env/
+
+# Environment variables
+.env
+.env.*
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.h5
+*.pb
+*.onnx
+*.tflite
+models/pytorch/
+models/tensorflow/
+
+# Datasets
+data/
+*.csv
+*.json.gz
+
+# Logs & temp files
+*.log
+*.tmp
+logs/
+runs/
+wandb/
+
+# Results (keep benchmark_results.json, ignore auto-generated)
+results/pytorch_inference_results.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/

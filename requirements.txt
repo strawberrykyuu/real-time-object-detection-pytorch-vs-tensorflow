@@ -1,0 +1,15 @@
+# Core deep learning
+torch>=2.0.1
+torchvision>=0.15.2
+
+# Web API
+Flask>=2.3.3
+Flask-Cors>=4.0.0
+
+# Image processing
+Pillow>=10.0.1
+opencv-python>=4.8.0
+
+# Data & utilities
+numpy>=1.24.3
+requests>=2.31.0

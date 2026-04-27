@@ -1,0 +1,9 @@
+{
+  "platform": "Windows",
+  "results": {
+    "detections": 1,
+    "inference_time": 3.968,
+    "device": "cpu"
+  },
+  "timestamp": 1760329804.499292
+}
